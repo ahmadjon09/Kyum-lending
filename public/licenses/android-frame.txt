@@ -1,0 +1,46 @@
+Official Device Art Frame Assets
+==================================
+
+Device frame PNGs downloaded with `device-art assets:sync` come from the
+Android Developers site:
+
+  https://developer.android.com/distribute/marketing-tools/device-art-resources/
+
+Google publishes that site content under the Android Developers Content
+License:
+
+  https://developer.android.com/license
+
+Documentation and code samples on the site (including device-art-generator.js)
+are licensed under the Apache License, Version 2.0.
+
+Other site content, including the device frame PNG assets cached by this CLI,
+is licensed under the Creative Commons Attribution 2.5 License:
+
+  https://creativecommons.org/licenses/by/2.5/
+
+Attribution
+-----------
+
+When you use cached official frame assets or output that incorporates them,
+provide attribution consistent with Creative Commons Attribution 2.5. For
+example:
+
+  Device frame artwork reproduced from work created and shared by the Android
+  Open Source Project and used according to terms described in the Creative
+  Commons 2.5 Attribution License.
+  https://developer.android.com/distribute/marketing-tools/device-art-generator
+
+Trademarks and usage
+--------------------
+
+Trademarks and brand features (including device likenesses) are not covered by
+the Creative Commons license. See Google's brand guidelines and the Device Art
+Generator usage note: framed graphics are for websites and promotional
+materials, not Google Play store listing screenshots.
+
+  https://developer.android.com/distribute/marketing-tools/brand-guidelines
+  https://developer.android.com/distribute/marketing-tools/device-art-generator
+
+This CLI does not grant any rights beyond those provided by Google. Do not
+redistribute synced assets as your own stock artwork.
