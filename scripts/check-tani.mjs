@@ -1,11 +1,11 @@
 import assert from 'node:assert/strict';
 import {onRequestGet,onRequestPost} from '../functions/api/tani.js';
-const req=(body,headers={})=>new Request('https://kuyla.test/api/tani',{method:'POST',headers:{'Content-Type':'application/json',...headers},body:JSON.stringify(body)});
+const req=(body,headers={})=>new Request('https://kyum.test/api/tani',{method:'POST',headers:{'Content-Type':'application/json',...headers},body:JSON.stringify(body)});
 const payload={uri:'data:audio/vnd.shazam.sig;base64,YWJj',samplems:7000};
 assert.equal((await onRequestPost({request:req({})})).status,400);
 assert.equal((await onRequestPost({request:req(payload,{Origin:'https://other.test'})})).status,403);
 assert.equal((await onRequestPost({request:req({uri:'a'.repeat(160000)})})).status,413);
-assert.equal((await onRequestGet({request:new Request('https://kuyla.test/api/tani?cover=https://example.org/a.png')})).status,400);
+assert.equal((await onRequestGet({request:new Request('https://kyum.test/api/tani?cover=https://example.org/a.png')})).status,400);
 const original=globalThis.fetch;
 try {
   globalThis.fetch=async (url,options)=>{

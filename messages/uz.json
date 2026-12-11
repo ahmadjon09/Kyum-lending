@@ -1,9 +1,9 @@
 {
-  "title": "Kuyla — Android uchun bepul, reklamasiz musiqa ilovasi",
+  "title": "Kyum — Android uchun bepul, reklamasiz musiqa ilovasi",
   "desc": "Millionlab qo‘shiqlarni reklamasiz tinglang, shaxsiy mikslarni kashf eting va atrofdagi musiqani taning. Android uchun, akkauntsiz.",
   "nav": [
     "Imkoniyatlar",
-    "Kuyla Tani",
+    "Kyum Tani",
     "Maxfiylik",
     "Savollar"
   ],
@@ -18,8 +18,8 @@
     "Ro‘yxatdan o‘tish yo‘q",
     "Android 7.0+"
   ],
-  "eyebrow": "KUYLA BILAN TANISHING",
-  "about": "Kuyla nima?",
+  "eyebrow": "KYUM BILAN TANISHING",
+  "about": "Kyum nima?",
   "aboutSub": "Qayta-qayta tinglaydigan taronangizdan hali kashf etmagan qo‘shig‘ingizgacha.",
   "cards": [
     [
@@ -32,7 +32,7 @@
     ],
     [
       "Tani",
-      "Yoqimli qo‘shiq eshitdingizmi? Kuyla Tani nomini soniyalar ichida topadi."
+      "Yoqimli qo‘shiq eshitdingizmi? Kyum Tani nomini soniyalar ichida topadi."
     ]
   ],
   "features": "Oddiy pleyerdan ko‘proq.",
@@ -54,7 +54,7 @@
       "Kunlik Mix 1–6, Kashfiyot haftaligi, Takrorda, Vaqt mashinasi va kayfiyat pleylistlari qurilmada hisoblanadi."
     ],
     [
-      "Kuyla Tani",
+      "Kyum Tani",
       "Ilovani ochmasdan atrofingizdagi qo‘shiqni taning."
     ],
     [
@@ -78,7 +78,7 @@
       "O‘zbekcha lotin va kirill, ruscha, inglizcha, turkcha va qozoqcha."
     ],
     [
-      "Kuyla Wrapped",
+      "Kyum Wrapped",
       "Oylik va yillik tinglash statistikasi hamda ulashiladigan kartalar."
     ],
     [
@@ -90,7 +90,7 @@
       "Butun kutubxonani bir faylga saqlang va boshqa telefonga ko‘chiring."
     ]
   ],
-  "day": "Bir kun Kuyla bilan.",
+  "day": "Bir kun Kyum bilan.",
   "moments": [
     [
       "07:30",
@@ -105,7 +105,7 @@
     [
       "14:15",
       "Kafedagi qo‘shiq",
-      "Kuyla Tani yordamida nima yangrayotganini biling."
+      "Kyum Tani yordamida nima yangrayotganini biling."
     ],
     [
       "23:00",
@@ -114,7 +114,7 @@
     ]
   ],
   "tani": "Bu qaysi qo‘shiq?",
-  "taniText": "Kuyla Tani atrofda yangrayotgan qo‘shiqni taniydi. Musiqa yangrayotganda tugmani bosing.",
+  "taniText": "Kyum Tani atrofda yangrayotgan qo‘shiqni taniydi. Musiqa yangrayotganda tugmani bosing.",
   "methods": [
     "Ovoz tugmasini ikki marta bosing",
     "Vidjet",
@@ -125,7 +125,7 @@
   "privacyText": "Akkaunt ham, kuzatuv ham yo‘q. Tinglash tarixi, pleylistlar va sozlamalar serverdagi akkauntda emas, telefoningizda saqlanadi.",
   "devices": "Har qanday ekranga mos.",
   "deviceText": "Telefon, bukiladigan qurilma yoki planshet: pleyer ekranga moslashadi. Android 7.0 yoki yangiroq versiya kerak.",
-  "gallery": "Kuyla ichkaridan.",
+  "gallery": "Kyum ichkaridan.",
   "galleryText": "Pleyerning turli rejimlari tasvirlangan. Kattalashtirish uchun rasmni tanlang.",
   "steps": "To‘rt qadamda o‘rnating.",
   "stepList": [
@@ -143,7 +143,7 @@
     ],
     [
       "Tinglang",
-      "Kuyla ilovasini ochib, birinchi qo‘shiqni toping."
+      "Kyum ilovasini ochib, birinchi qo‘shiqni toping."
     ]
   ],
   "versions": "Versiyalar tarixi",
@@ -151,12 +151,12 @@
   "faq": "Ko‘p so‘raladigan savollar.",
   "questions": [
     [
-      "Kuyla bepulmi?",
+      "Kyum bepulmi?",
       "Ha, reklama ham, obuna ham yo‘q."
     ],
     [
       "Nega ilovalar do‘konida yo‘q?",
-      "Kuyla do‘kon orqali emas, to‘g‘ridan-to‘g‘ri APK sifatida tarqatiladi."
+      "Kyum do‘kon orqali emas, to‘g‘ridan-to‘g‘ri APK sifatida tarqatiladi."
     ],
     [
       "APK xavfsizmi?",
@@ -175,7 +175,7 @@
       "Android 7.0 yoki undan yangi telefon, bukiladigan qurilma va planshetlar."
     ],
     [
-      "Kuyla Tani qanday ishlaydi?",
+      "Kyum Tani qanday ishlaydi?",
       "Atrofdagi tovushdan qo‘shiqni taniydi. Ovoz tugmasi, vidjet, tezkor sozlamalar yoki silkitish orqali ishga tushiring."
     ],
     [
@@ -199,16 +199,16 @@
     "Foydalanish shartlari",
     "Yuklab olish"
   ],
-  "back": "Kuyla bosh sahifasiga",
+  "back": "Kyum bosh sahifasiga",
   "checksum": "SHA-256 fayl relizdagi fayl bilan bir xil ekanini tekshiradi, xavfsizlikni kafolatlamaydi.",
-  "ios": "Kuyla hozircha faqat Android uchun.",
+  "ios": "Kyum hozircha faqat Android uchun.",
   "menu": "Menyu",
   "theme": "Rang rejimini almashtirish",
   "skip": "Kontentga o‘tish",
   "app": "Hozir ijro etilmoqda",
   "demoArt": "Binafsha va marjon rangdagi mavhum tovush to‘lqinlari",
-  "privacyBody": "Kuyla akkaunt talab qilmaydi va tinglashingizni kuzatmaydi. Tarix, pleylistlar va sozlamalar qurilmangizda saqlanadi. Zaxira nusxasini eksport qilsangiz, fayl qayerda saqlanishini o‘zingiz tanlaysiz. Qo‘shiqni tanish funksiyasi ishga tushirilganda mikrofon ishlatiladi. Saytdagi Tani ham faqat tugmani bosganingizda mikrofonni ishlatadi; moslikni izlash uchun qisqa yozuvdan qurilmada yaratilgan audio izi tashqi katalogga yuboriladi. Xom yozuv yuborilmaydi.",
-  "termsBody": "Kuyla bepul. APK faylini faqat rasmiy relizdan yuklang va o‘zingiz boshqaradigan qurilmaga o‘rnating. Faqat foydalanish huquqiga ega musiqangizni yuklang va ulashing. Yangilash yoki qurilmani almashtirishdan avval zaxira nusxasini saqlang.",
+  "privacyBody": "Kyum akkaunt talab qilmaydi va tinglashingizni kuzatmaydi. Tarix, pleylistlar va sozlamalar qurilmangizda saqlanadi. Zaxira nusxasini eksport qilsangiz, fayl qayerda saqlanishini o‘zingiz tanlaysiz. Qo‘shiqni tanish funksiyasi ishga tushirilganda mikrofon ishlatiladi. Saytdagi Tani ham faqat tugmani bosganingizda mikrofonni ishlatadi; moslikni izlash uchun qisqa yozuvdan qurilmada yaratilgan audio izi tashqi katalogga yuboriladi. Xom yozuv yuborilmaydi.",
+  "termsBody": "Kyum bepul. APK faylini faqat rasmiy relizdan yuklang va o‘zingiz boshqaradigan qurilmaga o‘rnating. Faqat foydalanish huquqiga ega musiqangizni yuklang va ulashing. Yangilash yoki qurilmani almashtirishdan avval zaxira nusxasini saqlang.",
   "scan": "Android qurilmada yuklash sahifasini ochish uchun skanerlang",
   "notFound": "Sahifa topilmadi",
   "taniUi": {
@@ -225,5 +225,6 @@
     "cover": "Albom muqovasi",
     "catalogUnavailable": "Musiqa katalogi hozir javob bermayapti. Birozdan keyin qayta urinib ko‘ring."
   },
-  "top": "Sahifa boshiga"
+  "top": "Sahifa boshiga",
+  "officialReleases": "Rasmiy relizlar"
 }
