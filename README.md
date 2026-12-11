@@ -27,6 +27,12 @@ Til yo‘llari: `/` (o‘zbekcha), `/ru/`, `/en/`. Har bir tilda maxfiylik siyos
 
 `SITE_URL` mutlaq canonical/OG URL, sitemap va QR kod uchun kerak. Mahalliy buildda u bo‘lmasa QR va sitemap yozuvlari yaratilmaydi. `wrangler.toml` statik chiqishni ko‘rsatadi. Istasangiz tayyor `out` papkasini `npm run deploy` orqali yuboring. Ish oqimlari qo‘shilmagan.
 
+### Build o‘tib, deploy `wrangler: not found` bilan to‘xtasa
+
+**Pages Git integratsiyasi (tavsiya):** Cloudflare’da **Workers & Pages → Create → Pages → Connect to Git** orqali repozitoriyni ulang. Yuqoridagi build sozlamalarini kiriting. Alohida deploy buyrug‘i kerak emas: Pages muvaffaqiyatli builddan keyin `out` papkasini o‘zi nashr qiladi. Agar sozlamalar majburiy **Deploy command** maydonini ko‘rsatsa, bu odatda **Workers Builds** oqimi; ushbu loyiha uchun Pages loyihasini tanlang.
+
+**Mavjud Pages loyihasiga CLI orqali yuborish:** repozitoriy ildizida `npm ci --include=dev` va `npm run build` bajaring, keyin `npm run deploy -- --project-name=kuyla-landing` buyrug‘ini ishlating. Loyiha nomi boshqacha bo‘lsa, haqiqiy Pages nomini yozing. `npm run deploy` lokal `node_modules/.bin/wrangler` ni topadi va `./out` ni uzatadi; shell’da yalang‘och `wrangler pages deploy` buyrug‘i lokal binarni topmasligi mumkin. CI orqali yuborilsa, Pages loyihasi joylashgan hisob uchun `CLOUDFLARE_ACCOUNT_ID` va Pages yozish huquqiga ega `CLOUDFLARE_API_TOKEN` maxfiy o‘zgaruvchilarini sozlang. Tokenni repozitoriyga qo‘shmang.
+
 Yangi APK e’lon qilinganda qayta build qiling. Build ommaviy reliz API’sidan oxirgi uchta versiyani o‘qiydi. APK variantlarini fayl nomida `universal`, `arm64-v8a` yoki `armeabi-v7a` bilan belgilang. SHA-256 faqat API asset digest’ida yoki `config/site.ts` dagi haqiqiy fallback’da bo‘lsa ko‘rinadi. API javobi bo‘lmasa fallback ishlaydi; real reliz ma’lumotlari taqdim etilmagani uchun boshlang‘ich fallback bo‘sh.
 
 Production oldidan `SITE_URL` bilan build qiling, real APK relizi va QR ishlashini tekshiring, Lighthouse va schema validator sinovlarini yakuniy domenda bajaring. Maxfiylik va foydalanish shartlari amaldagi ilova xatti-harakatlariga mosligini tasdiqlang.
