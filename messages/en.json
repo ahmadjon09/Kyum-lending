@@ -1,9 +1,9 @@
 {
-  "title": "Kuyla — Free, ad-free music for Android",
+  "title": "Kyum — Free, ad-free music for Android",
   "desc": "Listen without ads, find your next favorite mix and identify songs around you. Free, offline-ready and no account required.",
   "nav": [
     "Features",
-    "Kuyla Tani",
+    "Kyum Tani",
     "Privacy",
     "FAQ"
   ],
@@ -18,8 +18,8 @@
     "No sign-up",
     "Android 7.0+"
   ],
-  "eyebrow": "THE KUYLA EXPERIENCE",
-  "about": "What is Kuyla?",
+  "eyebrow": "THE KYUM EXPERIENCE",
+  "about": "What is Kyum?",
   "aboutSub": "From the song you can’t stop playing to the one you’ve never heard.",
   "cards": [
     [
@@ -32,7 +32,7 @@
     ],
     [
       "Identify",
-      "Hear a song you love? Kuyla Tani puts a name to it in seconds."
+      "Hear a song you love? Kyum Tani puts a name to it in seconds."
     ]
   ],
   "features": "More than a music player.",
@@ -54,7 +54,7 @@
       "Daily Mix 1–6, Discover Weekly, On Repeat, Time Machine and mood playlists are calculated on your device."
     ],
     [
-      "Kuyla Tani",
+      "Kyum Tani",
       "Identify music around you without opening the app."
     ],
     [
@@ -78,7 +78,7 @@
       "Uzbek in Latin and Cyrillic, Russian, English, Turkish and Kazakh."
     ],
     [
-      "Kuyla Wrapped",
+      "Kyum Wrapped",
       "See monthly and yearly listening stats and share your cards."
     ],
     [
@@ -90,7 +90,7 @@
       "Back up your entire library to one file and move it to another phone."
     ]
   ],
-  "day": "A day with Kuyla.",
+  "day": "A day with Kyum.",
   "moments": [
     [
       "07:30",
@@ -105,7 +105,7 @@
     [
       "14:15",
       "A song at the café",
-      "Find out what’s playing with Kuyla Tani."
+      "Find out what’s playing with Kyum Tani."
     ],
     [
       "23:00",
@@ -114,7 +114,7 @@
     ]
   ],
   "tani": "What song is that?",
-  "taniText": "Kuyla Tani identifies the music playing around you. Press the button while a song is playing.",
+  "taniText": "Kyum Tani identifies the music playing around you. Press the button while a song is playing.",
   "methods": [
     "Press the volume button twice",
     "Widget",
@@ -122,10 +122,10 @@
     "Shake"
   ],
   "privacy": "Your data stays yours.",
-  "privacyText": "No account and no trackers. Your listening history, playlists and settings live on your phone, not in a Kuyla account on a server.",
+  "privacyText": "No account and no trackers. Your listening history, playlists and settings live on your phone, not in a Kyum account on a server.",
   "devices": "Fits every screen.",
   "deviceText": "Phone, foldable or tablet: the player adapts to the device you use. Requires Android 7.0 or later.",
-  "gallery": "A look inside Kuyla.",
+  "gallery": "A look inside Kyum.",
   "galleryText": "Illustrated previews of the player in different modes. Select a preview to enlarge it.",
   "steps": "Install in four steps.",
   "stepList": [
@@ -143,7 +143,7 @@
     ],
     [
       "Listen",
-      "Open Kuyla and find your first song."
+      "Open Kyum and find your first song."
     ]
   ],
   "versions": "Release history",
@@ -151,12 +151,12 @@
   "faq": "Good to know.",
   "questions": [
     [
-      "Is Kuyla free?",
+      "Is Kyum free?",
       "Yes. There are no ads or subscriptions."
     ],
     [
       "Why isn’t it in the app store?",
-      "Kuyla is distributed directly as an APK rather than through an app store."
+      "Kyum is distributed directly as an APK rather than through an app store."
     ],
     [
       "Is an APK safe?",
@@ -175,7 +175,7 @@
       "Phones, foldables and tablets running Android 7.0 or later."
     ],
     [
-      "How does Kuyla Tani work?",
+      "How does Kyum Tani work?",
       "It uses audio around you to identify the song. Open it via the volume shortcut, widget, Quick Settings or shake gesture."
     ],
     [
@@ -199,16 +199,16 @@
     "Terms of use",
     "Download"
   ],
-  "back": "Back to Kuyla",
+  "back": "Back to Kyum",
   "checksum": "SHA-256 verifies that your file matches the published file; it does not guarantee safety.",
-  "ios": "Kuyla is currently available only for Android.",
+  "ios": "Kyum is currently available only for Android.",
   "menu": "Navigation",
   "theme": "Switch color theme",
   "skip": "Skip to content",
   "app": "Now playing",
   "demoArt": "Abstract violet and coral sound waves",
-  "privacyBody": "Kuyla does not require an account or track your listening. Your history, playlists and settings are stored on your device. If you export a backup, you choose where to keep that file. Song recognition uses your microphone only when you use the recognition feature. On this site, Tani uses the microphone only when you press the button. An audio fingerprint generated from the short recording on your device is sent to an external catalog to look for a match. The recording itself is not sent.",
-  "termsBody": "Kuyla is free to use. Download the APK only from an official release and install it on a device you control. Only download and share music you have the right to use. Keep a backup before updating or moving to a new device.",
+  "privacyBody": "Kyum does not require an account or track your listening. Your history, playlists and settings are stored on your device. If you export a backup, you choose where to keep that file. Song recognition uses your microphone only when you use the recognition feature. On this site, Tani uses the microphone only when you press the button. An audio fingerprint generated from the short recording on your device is sent to an external catalog to look for a match. The recording itself is not sent.",
+  "termsBody": "Kyum is free to use. Download the APK only from an official release and install it on a device you control. Only download and share music you have the right to use. Keep a backup before updating or moving to a new device.",
   "scan": "Scan to open the download page on Android",
   "notFound": "Page not found",
   "taniUi": {
@@ -225,5 +225,6 @@
     "cover": "Album cover",
     "catalogUnavailable": "The music catalog is temporarily unavailable. Please try again shortly."
   },
-  "top": "Back to top"
+  "top": "Back to top",
+  "officialReleases": "Official releases"
 }

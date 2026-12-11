@@ -2,7 +2,7 @@ export const locales = ['uz','ru','en'] as const;
 export type Locale = typeof locales[number];
 export const site = {
   origin: process.env.SITE_URL || '',
-  repo: process.env.RELEASE_REPO || 'ahmadjon09/Kyum-lending',
+  repo: process.env.RELEASE_REPO || 'ahmadjon09/Kyum-app',
   telegram: process.env.TELEGRAM_URL || '',
   fallback: [] as Release[],
 };
