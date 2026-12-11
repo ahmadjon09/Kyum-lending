@@ -10,12 +10,14 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "next dev --hostname 0.0.0.0",
     "build": "next build",
-    "preview": "wrangler pages dev ./out",
-    "deploy": "wrangler pages deploy ./out",
+    "preview": "wrangler dev",
+    "deploy": "wrangler deploy",
     "prebuild": "node scripts/og.mjs && node scripts/tani-assets.mjs",
     "check:export": "node scripts/check-export.mjs",
     "predev": "node scripts/tani-assets.mjs",
-    "check:tani": "node scripts/check-tani.mjs"
+    "check:tani": "node scripts/check-tani.mjs",
+    "deploy:pages": "wrangler pages deploy ./out --config wrangler.pages.toml",
+    "preview:pages": "wrangler pages dev ./out --config wrangler.pages.toml"
   },
   "repository": {
     "type": "git",
