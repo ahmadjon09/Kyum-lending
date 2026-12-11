@@ -24,19 +24,33 @@ export async function onRequestPost({request}) {
   const {uri,samplems}=data || {};
   if(typeof uri!=='string'||!/^data:audio\/vnd\.shazam\.sig;base64,[A-Za-z0-9+/]+={0,2}$/.test(uri)||!Number.isInteger(samplems)||samplems<1000||samplems>15000)return json({error:'invalid'},400);
   const now=Date.now();
-  const endpoint=`https://amp.shazam.com/discovery/v5/en-US/US/web/-/tag/${crypto.randomUUID()}/${crypto.randomUUID()}?sync=true&webv3=true&sampling=true&shazamapiversion=v3`;
+  const requestId=crypto.randomUUID();
+  const endpoint=`https://amp.shazam.com/discovery/v5/en-US/GB/iphone/-/tag/${requestId.toUpperCase()}/${crypto.randomUUID().toUpperCase()}?sync=true&webv3=true&sampling=true&connected=&shazamapiversion=v3&sharehub=true&hubv5minorversion=v5.1&hidelb=true&video=v3`;
+  const unavailable=(reason,upstreamStatus)=>{
+    console.warn('tani_catalog_unavailable',{requestId,reason,upstreamStatus});
+    return json({error:'catalog_unavailable',requestId},503);
+  };
   try {
-    const response=await fetch(endpoint,{method:'POST',redirect:'error',headers:{'Content-Type':'application/json','Accept':'application/json'},signal:AbortSignal.timeout(9000),body:JSON.stringify({timezone:'UTC',timestamp:now,signature:{uri,samplems,timestamp:now},context:{},geolocation:{}})});
-    if(!response.ok)return json({error:'upstream'},502);
-    const {track,matches}=await response.json();
-    if(!matches?.length||typeof track?.title!=='string')return json({track:null});
+    const response=await fetch(endpoint,{
+      method:'POST',redirect:'error',
+      headers:{'Content-Type':'application/json','Accept':'application/json','Accept-Language':'en-US','X-Shazam-Platform':'IPHONE','X-Shazam-AppVersion':'14.1.0'},
+      signal:AbortSignal.timeout(9000),
+      body:JSON.stringify({timezone:'UTC',timestamp:now,signature:{uri,samplems},context:{},geolocation:{}}),
+    });
+    if(!response.ok)return unavailable('http',response.status);
+    let result;
+    try {result=await response.json();} catch {return unavailable('invalid_json');}
+    if(!Array.isArray(result?.matches))return unavailable('unexpected_response');
+    const {track,matches}=result;
+    if(!matches.length)return json({track:null});
+    if(typeof track?.title!=='string'||!track.title.trim())return unavailable('incomplete_match');
     let cover;
     try {
       const url=new URL(track.images?.coverart);
       if(url.protocol==='https:'&&artwork.test(url.host)&&!url.username&&!url.password)cover='/api/tani?cover='+encodeURIComponent(url.href);
     } catch {}
     return json({track:{title:track.title.slice(0,200),artist:typeof track.subtitle==='string'?track.subtitle.slice(0,200):'',cover}});
-  } catch {return json({error:'upstream'},502);}
+  } catch (error) {return unavailable(error?.name==='TimeoutError'?'timeout':'network');}
 }
 
 export async function onRequestGet({request}) {
