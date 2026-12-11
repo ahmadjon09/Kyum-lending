@@ -3,7 +3,7 @@ import {useEffect,useRef,useState} from 'react';
 import {AudioLines, Music2, Square} from 'lucide-react';
 
 type Track={title:string;artist:string;cover?:string};
-export type TaniCopy={start:string; consent:string; listening:string; processing:string; stop:string; notFound:string; denied:string; unavailable:string; failed:string; cancelled:string; cover:string};
+export type TaniCopy={start:string; consent:string; listening:string; processing:string; stop:string; notFound:string; denied:string; unavailable:string; failed:string; catalogUnavailable:string; cancelled:string; cover:string};
 
 async function wav(blob:Blob){
   const context=new AudioContext();
@@ -69,6 +69,7 @@ export function Tani({copy:d}:{copy:TaniCopy}){
       const signature=await fingerprint(await wav(blob),signal);
       if(!signature){setState('notFound');return;}
       const response=await fetch('/api/tani',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(signature),signal});
+      if([502,503,504].includes(response.status)){setState('catalogUnavailable');return;}
       if(!response.ok)throw Error('recognition');
       const result=await response.json();
       setTrack(result.track);setState(result.track?'start':'notFound');

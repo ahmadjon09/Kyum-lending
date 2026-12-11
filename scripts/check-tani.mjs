@@ -10,7 +10,9 @@ const original=globalThis.fetch;
 try {
   globalThis.fetch=async (url,options)=>{
     assert.equal(new URL(url).hostname,'amp.shazam.com');
-    assert.deepEqual(JSON.parse(options.body).signature.uri,payload.uri);
+    assert.match(new URL(url).pathname,/\/GB\/iphone\/-\/tag\//);
+    assert.equal(options.headers['X-Shazam-Platform'],'IPHONE');
+    assert.deepEqual(JSON.parse(options.body).signature,payload);
     return Response.json({matches:[{}],track:{title:'Test track',subtitle:'Test artist',images:{coverart:'https://is1-ssl.mzstatic.com/cover.jpg'}}});
   };
   const result=await (await onRequestPost({request:req(payload)})).json();
@@ -19,6 +21,10 @@ try {
   globalThis.fetch=async()=>Response.json({matches:[]});
   assert.deepEqual(await (await onRequestPost({request:req(payload)})).json(),{track:null});
   globalThis.fetch=async()=>new Response(null,{status:429});
-  assert.equal((await onRequestPost({request:req(payload)})).status,502);
+  const unavailable=await onRequestPost({request:req(payload)});
+  assert.equal(unavailable.status,503);
+  assert.match((await unavailable.json()).requestId,/^[0-9a-f-]+$/i);
+  globalThis.fetch=async()=>Response.json({error:'upstream error'});
+  assert.equal((await onRequestPost({request:req(payload)})).status,503);
 } finally {globalThis.fetch=original;}
 console.log('Tani: input limits, match, artwork URL, no match, and upstream errors OK (mocked upstream).');

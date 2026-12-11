@@ -222,7 +222,8 @@
     "unavailable": "HTTPS orqali mikrofonni qo‘llaydigan brauzerda oching.",
     "failed": "Hozir qo‘shiqni aniqlab bo‘lmadi. Keyinroq qayta urinib ko‘ring.",
     "cancelled": "Tinglash bekor qilindi.",
-    "cover": "Albom muqovasi"
+    "cover": "Albom muqovasi",
+    "catalogUnavailable": "Musiqa katalogi hozir javob bermayapti. Birozdan keyin qayta urinib ko‘ring."
   },
   "top": "Sahifa boshiga"
 }

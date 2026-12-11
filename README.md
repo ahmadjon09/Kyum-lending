@@ -48,3 +48,13 @@ Telefon ramkasi [Android Device Art Generator](https://developer.android.com/dis
 ## Vebdagi Kuyla Tani
 
 `npm run build` va `npm run preview` orqali sinang: oddiy statik server `/api/tani` funksiyasini ishga tushirmaydi. Workers deployi `/api/tani` marshrutida `functions/` dagi umumiy Tani handlerini ishlatadi. Brauzer mikrofoni HTTPS (yoki mahalliy localhost) va foydalanuvchi ruxsatini talab qiladi. Faqat audio izi yuboriladi; sahifa xom yozuvni saqlamaydi va yubormaydi. Funksiya tashqi, norasmiy moslik endpointiga bog‘liq: u o‘zgarsa, Tani vaqtincha ishlamasligi mumkin. Ommaviy deployda `/api/tani` yo‘liga Cloudflare rate limit qoidasini qo‘llash tavsiya etiladi.
+
+### Tani katalogidagi xatolar
+
+`/api/tani` javobidagi `503` va `catalog_unavailable` tashqi katalog javob bermaganini yoki yaroqsiz javob qaytarganini bildiradi; bu “qo‘shiq topilmadi” degani emas. Cloudflare Workers logida `tani_catalog_unavailable` yozuvini `requestId` bo‘yicha topish mumkin. Unda sabab va mavjud bo‘lsa HTTP holat kodi bor; audio izi yoki yozuv loglanmaydi.
+
+## Ishlab chiqish vositalari va effektlar
+
+VS Code uchun shadcn MCP konfiguratsiyasi `.vscode/mcp.json` faylida. Bu ishlab chiqish vositasi, Cloudflare xizmatida ishga tushmaydi.
+
+Splash Cursor [React Bits](https://reactbits.dev/animations/splash-cursor) komponenti asosida qo‘shilgan ([manba reviziyasi](https://github.com/DavidHDev/react-bits/tree/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/ts-default/Animations/SplashCursor), [litsenziya](components/splash/LICENSE.txt)). Effekt faqat sichqonchali qurilmalarda va harakatni kamaytirish rejimi o‘chirilganda yuklanadi.
