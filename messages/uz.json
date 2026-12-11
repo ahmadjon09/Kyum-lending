@@ -1,0 +1,228 @@
+{
+  "title": "Kuyla — Android uchun bepul, reklamasiz musiqa ilovasi",
+  "desc": "Millionlab qo‘shiqlarni reklamasiz tinglang, shaxsiy mikslarni kashf eting va atrofdagi musiqani taning. Android uchun, akkauntsiz.",
+  "nav": [
+    "Imkoniyatlar",
+    "Kuyla Tani",
+    "Maxfiylik",
+    "Savollar"
+  ],
+  "badge": "ANDROID UCHUN YARATILGAN",
+  "headline": "Musiqangiz.",
+  "accent": "Reklamasiz va cheksiz.",
+  "intro": "Millionlab qo‘shiqlar, didingizga mos mikslar va musiqani bir zumda tanish. Barchasi bepul, reklamasiz va akkauntsiz.",
+  "apk": "APK yuklab olish",
+  "install": "Qanday o‘rnatiladi?",
+  "trust": [
+    "Reklama yo‘q",
+    "Ro‘yxatdan o‘tish yo‘q",
+    "Android 7.0+"
+  ],
+  "eyebrow": "KUYLA BILAN TANISHING",
+  "about": "Kuyla nima?",
+  "aboutSub": "Qayta-qayta tinglaydigan taronangizdan hali kashf etmagan qo‘shig‘ingizgacha.",
+  "cards": [
+    [
+      "Tingla",
+      "Millionlab qo‘shiqlar, albomlar, ijrochilar va pleylistlar bitta tezkor pleyerda."
+    ],
+    [
+      "Kashf et",
+      "Kunlik mikslar va yangi tavsiyalar tinglash odatlaringizga moslanadi."
+    ],
+    [
+      "Tani",
+      "Yoqimli qo‘shiq eshitdingizmi? Kuyla Tani nomini soniyalar ichida topadi."
+    ]
+  ],
+  "features": "Oddiy pleyerdan ko‘proq.",
+  "featureList": [
+    [
+      "Ulkan katalog",
+      "Millionlab qo‘shiqlar, albomlar, ijrochilar va pleylistlarni qidiring va darhol tinglang."
+    ],
+    [
+      "Bepul va reklamasiz",
+      "Obuna, reklama yoki ro‘yxatdan o‘tish shart emas."
+    ],
+    [
+      "Maxfiylik avvalo",
+      "Tarix, pleylistlar va sozlamalar telefoningizda qoladi. Kuzatuv yo‘q."
+    ],
+    [
+      "Didingizga mos",
+      "Kunlik Mix 1–6, Kashfiyot haftaligi, Takrorda, Vaqt mashinasi va kayfiyat pleylistlari qurilmada hisoblanadi."
+    ],
+    [
+      "Kuyla Tani",
+      "Ilovani ochmasdan atrofingizdagi qo‘shiqni taning."
+    ],
+    [
+      "Sinxron lirika",
+      "Qo‘shiq so‘zlarini karaoke uslubida kuzating."
+    ],
+    [
+      "Offline tinglash",
+      "Treklarni yuklab, internetsiz tinglang."
+    ],
+    [
+      "Ovoz sizga mos",
+      "Uzilishsiz ijro, crossfade, ekvalayzer, uyqu taymeri, tezlik va ovoz balandligini normallashtirish."
+    ],
+    [
+      "Har qanday ekran",
+      "Android 7.0+ telefonlar, bukiladigan qurilmalar va planshetlarga mos."
+    ],
+    [
+      "O‘z tilingizda",
+      "O‘zbekcha lotin va kirill, ruscha, inglizcha, turkcha va qozoqcha."
+    ],
+    [
+      "Kuyla Wrapped",
+      "Oylik va yillik tinglash statistikasi hamda ulashiladigan kartalar."
+    ],
+    [
+      "Yengil va tez",
+      "Kichik APK: hatto eski telefonlarda ham bir soniyadan tez ochiladi."
+    ],
+    [
+      "Kutubxona yoningizda",
+      "Butun kutubxonani bir faylga saqlang va boshqa telefonga ko‘chiring."
+    ]
+  ],
+  "day": "Bir kun Kuyla bilan.",
+  "moments": [
+    [
+      "07:30",
+      "Ertalabki miks",
+      "Kunni siz uchun tanlangan qo‘shiqlar bilan boshlang."
+    ],
+    [
+      "09:00",
+      "Yo‘lda offline",
+      "Aloqa uzilsa ham tinglashda davom eting."
+    ],
+    [
+      "14:15",
+      "Kafedagi qo‘shiq",
+      "Kuyla Tani yordamida nima yangrayotganini biling."
+    ],
+    [
+      "23:00",
+      "Uyqu oldidan",
+      "Taymerni yoqing va musiqa bilan dam oling."
+    ]
+  ],
+  "tani": "Bu qaysi qo‘shiq?",
+  "taniText": "Kuyla Tani atrofda yangrayotgan qo‘shiqni taniydi. Musiqa yangrayotganda tugmani bosing.",
+  "methods": [
+    "Ovoz tugmasini ikki marta bosing",
+    "Vidjet",
+    "Tezkor sozlamalar",
+    "Silkiting"
+  ],
+  "privacy": "Ma’lumotlaringiz — faqat sizniki.",
+  "privacyText": "Akkaunt ham, kuzatuv ham yo‘q. Tinglash tarixi, pleylistlar va sozlamalar serverdagi akkauntda emas, telefoningizda saqlanadi.",
+  "devices": "Har qanday ekranga mos.",
+  "deviceText": "Telefon, bukiladigan qurilma yoki planshet: pleyer ekranga moslashadi. Android 7.0 yoki yangiroq versiya kerak.",
+  "gallery": "Kuyla ichkaridan.",
+  "galleryText": "Pleyerning turli rejimlari tasvirlangan. Kattalashtirish uchun rasmni tanlang.",
+  "steps": "To‘rt qadamda o‘rnating.",
+  "stepList": [
+    [
+      "Yuklab oling",
+      "APK faylini shu saytdan saqlang."
+    ],
+    [
+      "Ruxsat bering",
+      "Android so‘raganda APK ochayotgan brauzer yoki fayl menejeriga ruxsat bering. Eski Android versiyalarida Xavfsizlik bo‘limidan Noma’lum manbalar bandini toping."
+    ],
+    [
+      "O‘rnating",
+      "APK faylini ochib, o‘rnatishni tasdiqlang. Keyin ruxsatni o‘chirib qo‘ying."
+    ],
+    [
+      "Tinglang",
+      "Kuyla ilovasini ochib, birinchi qo‘shiqni toping."
+    ]
+  ],
+  "versions": "Versiyalar tarixi",
+  "empty": "Hozircha ochiq APK relizi e’lon qilinmagan.",
+  "faq": "Ko‘p so‘raladigan savollar.",
+  "questions": [
+    [
+      "Kuyla bepulmi?",
+      "Ha, reklama ham, obuna ham yo‘q."
+    ],
+    [
+      "Nega ilovalar do‘konida yo‘q?",
+      "Kuyla do‘kon orqali emas, to‘g‘ridan-to‘g‘ri APK sifatida tarqatiladi."
+    ],
+    [
+      "APK xavfsizmi?",
+      "Faqat rasmiy relizdan yuklang. SHA-256 qiymati mavjud bo‘lsa, uni fayl xeshi bilan solishtiring. Moslik fayl relizdagidek ekanini bildiradi, xavfsizlikni kafolatlamaydi."
+    ],
+    [
+      "Akkaunt kerakmi?",
+      "Yo‘q, ilovani ochib darhol tinglang."
+    ],
+    [
+      "Offline ishlaydimi?",
+      "Ha, oldin yuklab olingan qo‘shiqlar internetsiz ijro etiladi."
+    ],
+    [
+      "Qaysi qurilmalar mos?",
+      "Android 7.0 yoki undan yangi telefon, bukiladigan qurilma va planshetlar."
+    ],
+    [
+      "Kuyla Tani qanday ishlaydi?",
+      "Atrofdagi tovushdan qo‘shiqni taniydi. Ovoz tugmasi, vidjet, tezkor sozlamalar yoki silkitish orqali ishga tushiring."
+    ],
+    [
+      "Ma’lumotlarim qayerda?",
+      "Tinglash tarixi, pleylistlar va sozlamalar qurilmangizda saqlanadi."
+    ],
+    [
+      "Qanday yangilanadi?",
+      "Yangi rasmiy APK faylini yuklab, mavjud ilova ustiga o‘rnating. Avval kutubxonani zaxiralang."
+    ],
+    [
+      "Tilni qanday o‘zgartiraman?",
+      "Ilova sozlamalarini oching va tilni tanlang."
+    ]
+  ],
+  "final": "Bugun tinglashni boshlang.",
+  "finalText": "Sizning musiqangiz, sizning telefoningiz. Akkaunt kerak emas.",
+  "footer": "Android uchun reklamasiz musiqa pleyeri.",
+  "legal": [
+    "Maxfiylik siyosati",
+    "Foydalanish shartlari",
+    "Yuklab olish"
+  ],
+  "back": "Kuyla bosh sahifasiga",
+  "checksum": "SHA-256 fayl relizdagi fayl bilan bir xil ekanini tekshiradi, xavfsizlikni kafolatlamaydi.",
+  "ios": "Kuyla hozircha faqat Android uchun.",
+  "menu": "Menyu",
+  "theme": "Rang rejimini almashtirish",
+  "skip": "Kontentga o‘tish",
+  "app": "Hozir ijro etilmoqda",
+  "demoArt": "Binafsha va marjon rangdagi mavhum tovush to‘lqinlari",
+  "privacyBody": "Kuyla akkaunt talab qilmaydi va tinglashingizni kuzatmaydi. Tarix, pleylistlar va sozlamalar qurilmangizda saqlanadi. Zaxira nusxasini eksport qilsangiz, fayl qayerda saqlanishini o‘zingiz tanlaysiz. Qo‘shiqni tanish funksiyasi ishga tushirilganda mikrofon ishlatiladi. Saytdagi Tani ham faqat tugmani bosganingizda mikrofonni ishlatadi; moslikni izlash uchun qisqa yozuvdan qurilmada yaratilgan audio izi tashqi katalogga yuboriladi. Xom yozuv yuborilmaydi.",
+  "termsBody": "Kuyla bepul. APK faylini faqat rasmiy relizdan yuklang va o‘zingiz boshqaradigan qurilmaga o‘rnating. Faqat foydalanish huquqiga ega musiqangizni yuklang va ulashing. Yangilash yoki qurilmani almashtirishdan avval zaxira nusxasini saqlang.",
+  "scan": "Android qurilmada yuklash sahifasini ochish uchun skanerlang",
+  "notFound": "Sahifa topilmadi",
+  "taniUi": {
+    "start": "Qo‘shiqni aniqlash",
+    "consent": "Tugmani bosganingizda mikrofon 7 soniyagacha ishlaydi. Moslikni qidirish uchun ovoz yozuvi emas, faqat audio izi yuboriladi.",
+    "listening": "Tinglayapman…",
+    "processing": "Qo‘shiqni qidiryapman…",
+    "stop": "To‘xtatish",
+    "notFound": "Mos qo‘shiq topilmadi. Musiqaga yaqinroq borib qayta urinib ko‘ring.",
+    "denied": "Mikrofonga kirib bo‘lmadi. Brauzer ruxsatlarini tekshiring.",
+    "unavailable": "HTTPS orqali mikrofonni qo‘llaydigan brauzerda oching.",
+    "failed": "Hozir qo‘shiqni aniqlab bo‘lmadi. Keyinroq qayta urinib ko‘ring.",
+    "cancelled": "Tinglash bekor qilindi.",
+    "cover": "Albom muqovasi"
+  },
+  "top": "Sahifa boshiga"
+}

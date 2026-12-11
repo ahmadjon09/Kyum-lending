@@ -1,0 +1,228 @@
+{
+  "title": "Kuyla — Free, ad-free music for Android",
+  "desc": "Listen without ads, find your next favorite mix and identify songs around you. Free, offline-ready and no account required.",
+  "nav": [
+    "Features",
+    "Kuyla Tani",
+    "Privacy",
+    "FAQ"
+  ],
+  "badge": "MADE FOR ANDROID",
+  "headline": "Your music.",
+  "accent": "No interruptions.",
+  "intro": "Millions of songs, mixes made for you, and instant song recognition. All free, without ads or an account.",
+  "apk": "Download APK",
+  "install": "How to install",
+  "trust": [
+    "No ads",
+    "No sign-up",
+    "Android 7.0+"
+  ],
+  "eyebrow": "THE KUYLA EXPERIENCE",
+  "about": "What is Kuyla?",
+  "aboutSub": "From the song you can’t stop playing to the one you’ve never heard.",
+  "cards": [
+    [
+      "Listen",
+      "Explore millions of songs, albums, artists and playlists in one fast player."
+    ],
+    [
+      "Discover",
+      "Daily Mixes and fresh picks, built around what you actually listen to."
+    ],
+    [
+      "Identify",
+      "Hear a song you love? Kuyla Tani puts a name to it in seconds."
+    ]
+  ],
+  "features": "More than a music player.",
+  "featureList": [
+    [
+      "A world of music",
+      "Search millions of tracks, albums, artists and playlists and play them right away."
+    ],
+    [
+      "Free, without ads",
+      "No subscription, interruptions or sign-up."
+    ],
+    [
+      "Private by design",
+      "Your history, playlists and settings stay on your phone. No tracking."
+    ],
+    [
+      "Mixes that feel like you",
+      "Daily Mix 1–6, Discover Weekly, On Repeat, Time Machine and mood playlists are calculated on your device."
+    ],
+    [
+      "Kuyla Tani",
+      "Identify music around you without opening the app."
+    ],
+    [
+      "Synced lyrics",
+      "Follow the words as the song plays, karaoke style."
+    ],
+    [
+      "Offline listening",
+      "Download songs to hear them without a connection."
+    ],
+    [
+      "Your sound, your settings",
+      "Gapless playback, crossfade, EQ, sleep timer, speed control and volume normalization."
+    ],
+    [
+      "Every screen",
+      "Made for phones, foldables and tablets on Android 7.0+."
+    ],
+    [
+      "In your language",
+      "Uzbek in Latin and Cyrillic, Russian, English, Turkish and Kazakh."
+    ],
+    [
+      "Kuyla Wrapped",
+      "See monthly and yearly listening stats and share your cards."
+    ],
+    [
+      "Light and quick",
+      "A small APK and startup in under a second, even on older phones."
+    ],
+    [
+      "Take your library with you",
+      "Back up your entire library to one file and move it to another phone."
+    ]
+  ],
+  "day": "A day with Kuyla.",
+  "moments": [
+    [
+      "07:30",
+      "Morning mix",
+      "Ease into the day with songs picked for you."
+    ],
+    [
+      "09:00",
+      "Offline on the road",
+      "Keep listening when the signal drops."
+    ],
+    [
+      "14:15",
+      "A song at the café",
+      "Find out what’s playing with Kuyla Tani."
+    ],
+    [
+      "23:00",
+      "Wind down",
+      "Set a sleep timer and let the music fade."
+    ]
+  ],
+  "tani": "What song is that?",
+  "taniText": "Kuyla Tani identifies the music playing around you. Press the button while a song is playing.",
+  "methods": [
+    "Press the volume button twice",
+    "Widget",
+    "Quick Settings",
+    "Shake"
+  ],
+  "privacy": "Your data stays yours.",
+  "privacyText": "No account and no trackers. Your listening history, playlists and settings live on your phone, not in a Kuyla account on a server.",
+  "devices": "Fits every screen.",
+  "deviceText": "Phone, foldable or tablet: the player adapts to the device you use. Requires Android 7.0 or later.",
+  "gallery": "A look inside Kuyla.",
+  "galleryText": "Illustrated previews of the player in different modes. Select a preview to enlarge it.",
+  "steps": "Install in four steps.",
+  "stepList": [
+    [
+      "Download",
+      "Save the APK from this site."
+    ],
+    [
+      "Allow installation",
+      "When Android prompts you, allow installs from the browser or file manager opening the APK. On older Android, look for Unknown sources in Security settings."
+    ],
+    [
+      "Install",
+      "Open the APK, confirm installation, then turn the permission off again."
+    ],
+    [
+      "Listen",
+      "Open Kuyla and find your first song."
+    ]
+  ],
+  "versions": "Release history",
+  "empty": "No public APK release is listed right now.",
+  "faq": "Good to know.",
+  "questions": [
+    [
+      "Is Kuyla free?",
+      "Yes. There are no ads or subscriptions."
+    ],
+    [
+      "Why isn’t it in the app store?",
+      "Kuyla is distributed directly as an APK rather than through an app store."
+    ],
+    [
+      "Is an APK safe?",
+      "Download only from the official release link. If a SHA-256 digest is published, compare it with the file’s hash. A match confirms the file matches the release, not that it is risk-free."
+    ],
+    [
+      "Do I need an account?",
+      "No. Open the app and start listening."
+    ],
+    [
+      "Does it work offline?",
+      "Yes, for songs you previously downloaded."
+    ],
+    [
+      "Which devices are supported?",
+      "Phones, foldables and tablets running Android 7.0 or later."
+    ],
+    [
+      "How does Kuyla Tani work?",
+      "It uses audio around you to identify the song. Open it via the volume shortcut, widget, Quick Settings or shake gesture."
+    ],
+    [
+      "Where is my data saved?",
+      "Your listening history, playlists and settings stay on your device."
+    ],
+    [
+      "How do I update?",
+      "Download and install a newer official APK over the existing app. Back up your library first."
+    ],
+    [
+      "How do I change the language?",
+      "Open the app settings and choose your language."
+    ]
+  ],
+  "final": "Start listening today.",
+  "finalText": "Your music. Your phone. No account needed.",
+  "footer": "An ad-free music player for Android.",
+  "legal": [
+    "Privacy policy",
+    "Terms of use",
+    "Download"
+  ],
+  "back": "Back to Kuyla",
+  "checksum": "SHA-256 verifies that your file matches the published file; it does not guarantee safety.",
+  "ios": "Kuyla is currently available only for Android.",
+  "menu": "Navigation",
+  "theme": "Switch color theme",
+  "skip": "Skip to content",
+  "app": "Now playing",
+  "demoArt": "Abstract violet and coral sound waves",
+  "privacyBody": "Kuyla does not require an account or track your listening. Your history, playlists and settings are stored on your device. If you export a backup, you choose where to keep that file. Song recognition uses your microphone only when you use the recognition feature. On this site, Tani uses the microphone only when you press the button. An audio fingerprint generated from the short recording on your device is sent to an external catalog to look for a match. The recording itself is not sent.",
+  "termsBody": "Kuyla is free to use. Download the APK only from an official release and install it on a device you control. Only download and share music you have the right to use. Keep a backup before updating or moving to a new device.",
+  "scan": "Scan to open the download page on Android",
+  "notFound": "Page not found",
+  "taniUi": {
+    "start": "Identify a song",
+    "consent": "Pressing the button uses your microphone for up to 7 seconds. Only the audio fingerprint, not the recording, is sent to look for a match.",
+    "listening": "Listening…",
+    "processing": "Looking for a match…",
+    "stop": "Stop listening",
+    "notFound": "No match found. Move closer to the music and try again.",
+    "denied": "Could not access your microphone. Check your browser permissions.",
+    "unavailable": "Open this page over HTTPS in a browser that supports microphone recording.",
+    "failed": "Recognition is temporarily unavailable. Please try again later.",
+    "cancelled": "Listening cancelled.",
+    "cover": "Album cover"
+  },
+  "top": "Back to top"
+}

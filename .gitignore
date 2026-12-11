@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.wrangler
+*.tsbuildinfo
+
+public/og/
+.env*
+
+public/tani/
