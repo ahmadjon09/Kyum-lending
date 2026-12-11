@@ -13,25 +13,29 @@ npm run preview
 
 Til yo‘llari: `/` (o‘zbekcha), `/ru/`, `/en/`. Har bir tilda maxfiylik siyosati, shartlar va yuklab olish sahifasi mavjud. Vebdagi Tani tugmasi bosilgandagina mikrofonni so‘raydi. Galereyadagi rasmlar mahsulot skrinshotlari emas, maketlardir.
 
-## Cloudflare Pages
+## Cloudflare’ga telefondan avtomatik deploy
+
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/ahmadjon09/Kyum-lending)
+
+`main` branch’da ushbu konfiguratsiya paydo bo‘lgach, tugmani bosing, Cloudflare va GitHub’da kirishni tasdiqlang, so‘ng **Deploy** ni bosing. Cloudflare bu usulda GitHub hisobingizda repo nusxasini yaratishi mumkin. Keyingi pushlar Cloudflare Workers Builds orqali avtomatik build va deploy qilinadi. Kompyuter yoki terminal kerak emas.
+
+**Allaqachon Cloudflare Worker yaratgan bo‘lsangiz**, yangisini ochish shart emas. Mavjud loyihaning **Settings → Builds** bo‘limida quyidagilarni qo‘ying, so‘ng qayta deploy qiling:
 
 | Sozlama | Qiymat |
 | --- | --- |
-| Framework preset | None |
+| Worker nomi | `kuyla-landing` (`wrangler.toml` bilan bir xil) |
+| Production branch | `main` |
+| Root directory | Repozitoriy ildizi |
 | Build command | `npm run build` |
-| Build output directory | `out` |
-| `NODE_VERSION` | `22` |
-| `SITE_URL` | Yakuniy HTTPS origin (yo‘l yoki oxirgi `/` belgisisiz) |
-| `RELEASE_REPO` | APK relizlari e’lon qilinadigan repo, `owner/repo` formatida |
-| `TELEGRAM_URL` | Rasmiy kanal manzili (ixtiyoriy) |
+| Deploy command | `npm run deploy` |
+| API token (Builds) | Cloudflare avtomatik boshqaradigan token |
+| `SITE_URL` (build variable) | Yakuniy HTTPS origin, masalan, Worker’ning `workers.dev` manzili |
+| `RELEASE_REPO` (ixtiyoriy build variable) | APK relizlari repozitoriysi, `owner/repo` formatida |
+| `TELEGRAM_URL` (ixtiyoriy build variable) | Rasmiy kanal URL’i |
 
-`SITE_URL` mutlaq canonical/OG URL, sitemap va QR kod uchun kerak. Mahalliy buildda u bo‘lmasa QR va sitemap yozuvlari yaratilmaydi. `wrangler.toml` statik chiqishni ko‘rsatadi. Istasangiz tayyor `out` papkasini `npm run deploy` orqali yuboring. Ish oqimlari qo‘shilmagan.
+Avvalgi deploy uchun qo‘lda qo‘shilgan `CLOUDFLARE_API_TOKEN` yoki noto‘g‘ri `CLOUDFLARE_ACCOUNT_ID` build o‘zgaruvchisi bo‘lsa, uni olib tashlang va Workers Builds boshqaradigan tokenni tanlang. `npm run deploy` endi **`wrangler deploy`** chaqiradi; eski `wrangler pages deploy` buyrug‘ini qayta kiritmang. Wrang­ler bitta deploy’da `out/` dagi statik fayllar va `/api/tani` Worker marshrutini yuboradi. `SITE_URL` mutlaq canonical/OG URL, sitemap va QR kod uchun kerak; uni ixtiyoriy ravishda birinchi deploydan keyin qo‘shib qayta build qilsa bo‘ladi. GitHub Actions ishlatilmaydi.
 
-### Build o‘tib, deploy `wrangler: not found` bilan to‘xtasa
-
-**Pages Git integratsiyasi (tavsiya):** Cloudflare’da **Workers & Pages → Create → Pages → Connect to Git** orqali repozitoriyni ulang. Yuqoridagi build sozlamalarini kiriting. Alohida deploy buyrug‘i kerak emas: Pages muvaffaqiyatli builddan keyin `out` papkasini o‘zi nashr qiladi. Agar sozlamalar majburiy **Deploy command** maydonini ko‘rsatsa, bu odatda **Workers Builds** oqimi; ushbu loyiha uchun Pages loyihasini tanlang.
-
-**Mavjud Pages loyihasiga CLI orqali yuborish:** repozitoriy ildizida `npm ci --include=dev` va `npm run build` bajaring, keyin `npm run deploy -- --project-name=kuyla-landing` buyrug‘ini ishlating. Loyiha nomi boshqacha bo‘lsa, haqiqiy Pages nomini yozing. `npm run deploy` lokal `node_modules/.bin/wrangler` ni topadi va `./out` ni uzatadi; shell’da yalang‘och `wrangler pages deploy` buyrug‘i lokal binarni topmasligi mumkin. CI orqali yuborilsa, Pages loyihasi joylashgan hisob uchun `CLOUDFLARE_ACCOUNT_ID` va Pages yozish huquqiga ega `CLOUDFLARE_API_TOKEN` maxfiy o‘zgaruvchilarini sozlang. Tokenni repozitoriyga qo‘shmang.
+Mavjud **Pages** loyihasini CLI orqali saqlab qolish kerak bo‘lsa, alohida `wrangler.pages.toml` konfiguratsiyasi va `npm run deploy:pages` skripti mavjud. Bu variant yuqoridagi bir bosishli Workers oqimidan alohida.
 
 Yangi APK e’lon qilinganda qayta build qiling. Build ommaviy reliz API’sidan oxirgi uchta versiyani o‘qiydi. APK variantlarini fayl nomida `universal`, `arm64-v8a` yoki `armeabi-v7a` bilan belgilang. SHA-256 faqat API asset digest’ida yoki `config/site.ts` dagi haqiqiy fallback’da bo‘lsa ko‘rinadi. API javobi bo‘lmasa fallback ishlaydi; real reliz ma’lumotlari taqdim etilmagani uchun boshlang‘ich fallback bo‘sh.
 
@@ -43,4 +47,4 @@ Telefon ramkasi [Android Device Art Generator](https://developer.android.com/dis
 
 ## Vebdagi Kuyla Tani
 
-`npm run build` va `npm run preview` orqali sinang: oddiy statik server `/api/tani` funksiyasini ishga tushirmaydi. Cloudflare Pages deployida `functions/` papkasi loyiha ildizida turishi kerak. Brauzer mikrofoni HTTPS (yoki mahalliy localhost) va foydalanuvchi ruxsatini talab qiladi. Faqat audio izi yuboriladi; sahifa xom yozuvni saqlamaydi va yubormaydi. Funksiya tashqi, norasmiy moslik endpointiga bog‘liq: u o‘zgarsa, Tani vaqtincha ishlamasligi mumkin. Ommaviy deployda `/api/tani` yo‘liga Cloudflare rate limit qoidasini qo‘llash tavsiya etiladi.
+`npm run build` va `npm run preview` orqali sinang: oddiy statik server `/api/tani` funksiyasini ishga tushirmaydi. Workers deployi `/api/tani` marshrutida `functions/` dagi umumiy Tani handlerini ishlatadi. Brauzer mikrofoni HTTPS (yoki mahalliy localhost) va foydalanuvchi ruxsatini talab qiladi. Faqat audio izi yuboriladi; sahifa xom yozuvni saqlamaydi va yubormaydi. Funksiya tashqi, norasmiy moslik endpointiga bog‘liq: u o‘zgarsa, Tani vaqtincha ishlamasligi mumkin. Ommaviy deployda `/api/tani` yo‘liga Cloudflare rate limit qoidasini qo‘llash tavsiya etiladi.
